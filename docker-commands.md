@@ -6,7 +6,7 @@
 * **docker stop $(docker ps -a -q)** - остановка всех Docker контейнеров
 * **docker rm $(docker ps -a -q)** - удаление всех Docker контейнеров
 * **docker-compose up -d** - запуск всех контейнеров
-* **docker-compose exec php bach** - вход в контейнер
+* **docker-compose exec php bash** - вход в контейнер
 * **docker exec -it container-id /bin/sh** - вход в контейнер 
 * **docker-machine stop default** - остановка докер машины с именем дефолт
 * **docker-machine start default** - запуск докер машины с именем дефолт
