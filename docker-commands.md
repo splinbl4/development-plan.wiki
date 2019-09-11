@@ -8,10 +8,8 @@
 * **docker-compose up -d** - запуск всех контейнеров
 * **docker-compose exec php bash** - вход в контейнер
 * **docker exec -it container-id /bin/sh** - вход в контейнер
- 
 * **docker-machine stop default** - остановка докер машины с именем дефолт
 * **docker-machine start default** - запуск докер машины с именем дефолт
-
 * **docker images** - список всех локальных Docker-образов
 * **docker rmi 'image'** - удалить Docker-образ по IMAGE ID
 * **docker rmi -f 'image'** - принудительно удалить Docker-образ
