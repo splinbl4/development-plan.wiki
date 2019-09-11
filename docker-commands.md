@@ -10,3 +10,8 @@
 * **docker exec -it container-id /bin/sh** - вход в контейнер 
 * **docker-machine stop default** - остановка докер машины с именем дефолт
 * **docker-machine start default** - запуск докер машины с именем дефолт
+* **docker images** - список всех локальных Docker-образов
+* **docker rmi <image>** - удалить Docker-образ по IMAGE ID
+* **docker rmi -f <image>** - принудительно удалить Docker-образ
+* **docker image prune -a -f** - удалить все неиспользуемые Docker-образы
+* **docker rmi -f $(docker images -q)** - принудительно удалить все Docker-образы
